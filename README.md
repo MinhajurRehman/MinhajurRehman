@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://minhaj-ur-rehman.vercel.app"><img src="https://img.shields.io/badge/Portfolio-C6F432?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/minhaj-ur-rehman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/minhaj-ur-rehman-21502417a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:minhajurrehman42069@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
